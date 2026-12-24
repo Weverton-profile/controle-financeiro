@@ -2,7 +2,7 @@
 
 A personal finance management application developed to make it easier to manage income, expenses, accounts, and transfers through an intuitive and responsive interface.
 
-🌐 **Live application:** [WEV Personal Finance](https://controle-financeiro-wev.pages.dev/)
+**Live application:** [WEV Personal Finance](https://controle-financeiro-wev.pages.dev/)
 
 ## About the Project
 
@@ -154,7 +154,7 @@ Installation procedures and available features may vary depending on the browser
 - Offline functionality testing.
 - Testing of the Cloudflare Pages production deployment.
 
-## 📄 License
+## License
 
 This project was developed for personal use and sharing with selected users.
 
